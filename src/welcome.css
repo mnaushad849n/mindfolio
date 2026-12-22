@@ -1,0 +1,32 @@
+.gate{background:radial-gradient(ellipse at 17% 49%,#e9efff77 0%,transparent 62%),#f8faff;min-height:100svh;display:flex;flex-direction:column;padding:0 6vw;color:#182542}
+.gatebar,.gatefoot{display:flex;justify-content:space-between;align-items:center;min-height:86px}
+.gatebar>div,.gatebar>span,.gatecount,.gateinfo{display:flex;align-items:center;gap:10px}
+.gatebar>div{font-weight:730;font-size:23px;letter-spacing:-1px}
+.gatebar>span,.gatefoot{color:#586882;font-size:13px}
+.gatebar svg,.gateinfo svg,.gatecount svg{width:18px;height:18px;flex-shrink:0}
+.gatebar svg{color:#167963}
+.gatebody{margin:auto;display:grid;align-items:center;grid-template-columns:1fr minmax(365px,442px);width:min(100%,1030px);gap:7%;padding:40px 0}
+.gateintro{position:relative;padding-bottom:100px}
+.gateeyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#345fe7;font-weight:700}
+.gateintro h1{font-size:clamp(46px,5.4vw,77px);line-height:1.05;letter-spacing:-.06em;margin:23px 0;font-weight:690}
+.gateintro h1 span{color:#345fe7}
+.gateintro p{font-size:18px;max-width:420px;color:#53617b;line-height:1.65}
+.gateridge{position:absolute;left:-4%;bottom:-65px;width:107%;height:168px;background:url('./ridge.svg') center 53% / 100% auto no-repeat;mask-image:linear-gradient(transparent,#000 20%,#000 74%,transparent);opacity:.8}
+.gatecard{background:white;border:1px solid #e1e7f6;border-radius:22px;padding:clamp(24px,3vw,38px);box-shadow:0 18px 65px #2440830d,0 2px 5px #24408306}
+.gatecard h2{font-size:25px;line-height:1.25;letter-spacing:-.9px;margin:0 0 10px}
+.gatecard p{font-size:15px;color:#59667e;line-height:1.55;margin:0 0 22px}
+.gatecard .dropzone{width:100%;border:1.5px dashed #a4b9f9;border-radius:14px;padding:26px 0;display:flex;flex-direction:column;background:#f5f8ff;gap:5px;color:#2956d5}
+.gatecard .dropzone:hover,.gatecard .dropzone.drag{background:#ebf1ff;border-color:#345fe7}
+.dropzone i{width:47px;height:47px;background:#e4edff;display:grid;place-items:center;border-radius:14px;margin-bottom:6px}
+.dropzone i svg{width:24px;height:24px}
+.dropzone strong{font-size:16px}
+.dropzone span,.gateinfo{font-size:13px;font-weight:400;color:#5c6b86;line-height:1.5}
+.gatecard .starter,.gatecard .primary{width:100%;margin-top:15px;min-height:46px}
+.gateinfo{align-items:flex-start;margin-top:23px;padding-top:20px;border-top:1px solid #e9eef7}
+.gatecard label{margin:16px 0;font-size:14px;display:block;font-weight:550}
+.gatecard .check{display:flex;gap:8px;align-items:center}
+.gatecard input[type=password]{width:100%;margin-top:7px;border:1px solid #ced8eb;border-radius:8px;padding:10px 12px}
+.gatecount{color:#1a735b;font-size:13px;padding:10px 0 2px}
+.gatecard .textbtn{margin:10px 0;white-space:normal}
+@media(max-width:800px){.gatebody{grid-template-columns:1fr;gap:24px;max-width:490px;padding:30px 0}.gateintro{padding:0}.gateintro h1{font-size:43px;margin:12px 0}.gateintro h1 br{display:none}.gateintro h1 br+span:before{content:" "}.gateintro p{font-size:16px}.gateridge{display:none}.gatebar{min-height:68px}.gatebar>div{font-size:20px}.gatebar>span{font-size:12px;gap:6px}.gatefoot{min-height:60px}}
+@media(max-width:445px){.gateintro h1{font-size:36px}.gateintro p,.gateeyebrow{display:none}.gatebody{padding:18px 0;gap:10px}.gatecard{padding:22px}.gatecard h2{font-size:22px}.gatebar>span svg{display:none}}
