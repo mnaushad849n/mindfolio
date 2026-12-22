@@ -1,6 +1,12 @@
 # Mindfolio
 
+[![Live Site](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-0F766E?style=flat-square)](https://mnaushad849n.github.io/mindfolio/)
+[![CI](https://github.com/mnaushad849n/mindfolio/actions/workflows/ci.yml/badge.svg)](https://github.com/mnaushad849n/mindfolio/actions/workflows/ci.yml)
+[![License: MIT](https://img.shields.io/badge/License-MIT-2E8B57?style=flat-square)](LICENSE)
+
 A local research workspace for mental health monitoring, recommender systems and decision support. The static app starts empty. No accounts or server database are required.
+
+**Live app:** [mnaushad849n.github.io/mindfolio](https://mnaushad849n.github.io/mindfolio/)
 
 ## Open a workspace
 
@@ -20,7 +26,24 @@ Workspaces with source indexes also show the original workbook snapshots, roadma
 
 ## Development and hosting
 
-The prebuilt site is in `docs/`. For GitHub Pages, select **Deploy from a branch**, choose the default branch and **/docs**, then save. All paths are relative.
+The prebuilt site is in `docs/` (`docs/ridge.svg` is emitted from `src/ridge.svg` during build). For GitHub Pages, select **Deploy from a branch**, choose the default branch and **/docs**, then save. All paths are relative.
 
-Use a recent Node.js release and run `npm install`, `npm run check` and `npm run build` to regenerate the static files. Preview locally with `python -m http.server 8000 --directory docs` and open `http://localhost:8000`. Use HTTPS or localhost for Web Crypto. Third-party notices are in `docs/NOTICE.txt`.
+Use a recent Node.js release and run:
 
+```bash
+npm ci
+npm run check
+npm run build
+```
+
+Preview locally with `python -m http.server 8000 --directory docs` and open `http://localhost:8000`. Use HTTPS or localhost for Web Crypto. Third-party notices are in `docs/NOTICE.txt`.
+
+## License
+
+Released under the [MIT License](LICENSE).
+
+## Contact
+
+- GitHub: [github.com/mnaushad849n](https://github.com/mnaushad849n)
+- LinkedIn: [Md Naushad](https://www.linkedin.com/in/md-naushad-a9baa9184)
+- Email: [md92927@gmail.com](mailto:md92927@gmail.com)
